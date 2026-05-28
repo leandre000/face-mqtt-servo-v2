@@ -94,6 +94,8 @@ def main():
         print("Rebooting in 5 seconds...")
         time.sleep(5)
         import machine
+import utils.transport
+import utils.session
         machine.reset()
 
 if __name__ == "__main__":
